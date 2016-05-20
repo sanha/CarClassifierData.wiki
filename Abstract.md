@@ -1,4 +1,3 @@
-## Car Classifier Abstract
 #### 1. Extract feature with R-CNN
 모델에 상관 없이 [Issue#6](https://github.com/sanha/CarClassifier/issues/6)에서 정의한 part별 이미지를 모은 후, 이를 R-CNN에 적용하여 차 사진 안의 각 part를 추출할 수 있도록 한다.
 
